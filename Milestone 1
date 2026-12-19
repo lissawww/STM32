@@ -5,7 +5,7 @@ void delay_ms(uint32_t ms)
     volatile uint32_t count = ms * 1600U;
 
     while (count > 0)
-    {
+    { 
         count--;
     }
 }
